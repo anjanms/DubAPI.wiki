@@ -1,0 +1,208 @@
+## Events
+
+- [chatMessage](#chatmessage)
+- [chatSkip](#chatskip)
+- [deleteChatMessage](#deletechatmessage)
+- [roomPlaylistUpdate](#roomplaylistupdate)
+- [roomPlaylistDub](#roomplaylistdub)
+- [userBan](#userban)
+- [userJoin](#userjoin)
+- [userKick](#userkick)
+- [userLeave](#userleave)
+- [userMute](#usermute)
+- [userSetRole](#usersetrole)
+- [userUnban](#userunban)
+- [userUnmute](#userunmute)
+- [userUnsetRole](#userunsetrole)
+- [userUpdate](#userupdate)
+
+---
+
+#### chatMessage
+
+```javascript
+{
+    message: 'test',
+    time: 1445428545192,
+    type: 'chat-message',
+    user: {userObject},
+    id: '5609c755970e920300a44e88-1445428545192'
+}
+```
+
+---
+
+#### chatSkip
+
+```javascript
+{
+    type: 'chat-skip',
+    user: {userObject}
+}
+```
+
+---
+
+#### deleteChatMessage
+
+```javascript
+{
+    type: 'delete-chat-message',
+    user: {userObject},
+    id: '5609c755970e920300a44e88-1445428545192'
+}
+```
+
+---
+
+#### roomPlaylistUpdate
+
+```javascript
+{
+    startTime: -1,
+    type: 'room_playlist-update',
+    lastPlay: {
+        id: '562564be6b682b29004e7e10',
+        media: {mediaObject},
+        user: {userObject},
+        score: {
+            updubs: 5,
+            downdubs: 0
+        }
+    },
+    media: {mediaObject},
+    user: {userObject},
+    id: '5626ec596d3e992800d9c461'
+}
+```
+
+---
+
+#### roomPlaylistDub
+
+```javascript
+{
+    type: 'room_playlist-dub',
+    user: {userObject},
+    dubtype: 'updub'
+}
+```
+
+---
+
+#### userBan
+
+```javascript
+{
+    time: '0',
+    user: {userObject},
+    type: 'user-ban',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userJoin
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-join'
+}
+```
+
+---
+
+#### userKick
+
+```javascript
+{
+    message: '',
+    user: {userObject},
+    type: 'user-kick',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userLeave
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-leave'
+}
+```
+
+---
+
+#### userMute
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-mute',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userSetRole
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-setrole',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userUnban
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-unban',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userUnmute
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-unmute',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userUnsetRole
+
+```javascript
+{
+    user: {userObject},
+    type: 'user-unsetrole',
+    mod: {userObject}
+}
+```
+
+---
+
+#### userUpdate
+
+```javascript
+{
+    type: 'user-update',
+    user: {userObject}
+}
+```
