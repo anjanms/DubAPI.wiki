@@ -88,7 +88,9 @@ Get the last 512 chat message events.
 
 #### sendChat
 
-Send a message in the chat. _Note: Message will be split into multiple messages if over 140 chars._
+Send a message in the chat. 
+
+_Note: Message will be split into multiple messages if over 140 chars._
 
 `bot.sendChat('test');`
 
@@ -116,6 +118,7 @@ Delete a chat message.
 
 ###### Arguments
 **id** `string` The id of the message to delete
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
@@ -128,7 +131,9 @@ Ban a user from the room.
 
 ###### Arguments
 **id** `string` The id of the user to ban
+
 **time** `number` An optional duration in minutes (defaults to 0 for forever)
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
@@ -141,6 +146,7 @@ Unban a user from the room.
 
 ###### Arguments
 **id** `string` The id of the user to unban
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
@@ -153,7 +159,9 @@ Kick a user from the room.
 
 ###### Arguments
 **id** `string` The id of the user to kick
+
 **msg** `string` An optional kick message
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
@@ -166,6 +174,7 @@ Mute a user.
 
 ###### Arguments
 **id** `string` The id of the user to mute
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
@@ -178,6 +187,7 @@ Unmute a user.
 
 ###### Arguments
 **id** `string` The id of the user to unmute
+
 **callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
