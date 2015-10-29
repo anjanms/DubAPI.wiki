@@ -12,7 +12,7 @@
 - [moderateKickUser](#moderatekickuser)
 - [moderateMuteUser](#moderatemuteuser)
 - [moderateUnmuteUser](#moderateunmuteuser)
-- [moderateRemoveDJ](#moderateRemoveDJ)
+- [moderateRemoveDJ](#moderateremovedj)
 - [updub](#updub)
 - [downdub](#downdub)
 - [getMedia](#getmedia)
