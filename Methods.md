@@ -41,7 +41,7 @@
 
 Connect to a room using its slug. (the part after https://dubtrack.fm/join/)
 
-`bot.connect('friendship-is-magic');`
+`bot.connect(slug);`
 
 ###### Arguments
 **slug** `string` The room slug to connect to
@@ -93,7 +93,7 @@ Send a message in the chat.
 
 _Note: Message will be split into multiple messages if over 140 chars._
 
-`bot.sendChat('test');`
+`bot.sendChat(message);`
 
 ###### Arguments
 **message** `string` The message to send
@@ -115,7 +115,7 @@ Skip the currently playing song.
 
 Delete a chat message.
 
-`bot.moderateDeleteChat('5609c755970e920300a44e88-1445428545192', callback);`
+`bot.moderateDeleteChat(id, callback);`
 
 ###### Arguments
 **id** `string` The id of the message to delete
@@ -128,7 +128,7 @@ Delete a chat message.
 
 Ban a user from the room.
 
-`bot.moderateBanUser('5609c755970e920300a44e88', time, callback);`
+`bot.moderateBanUser(id, time, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to ban
@@ -143,7 +143,7 @@ Ban a user from the room.
 
 Unban a user from the room.
 
-`bot.moderateUnbanUser('5609c755970e920300a44e88', callback);`
+`bot.moderateUnbanUser(id, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to unban
@@ -156,7 +156,7 @@ Unban a user from the room.
 
 Kick a user from the room.
 
-`bot.moderateKickUser('5609c755970e920300a44e88', msg, callback);`
+`bot.moderateKickUser(id, msg, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to kick
@@ -171,7 +171,7 @@ Kick a user from the room.
 
 Mute a user.
 
-`bot.moderateMuteUser('5609c755970e920300a44e88', callback);`
+`bot.moderateMuteUser(id, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to mute
@@ -184,7 +184,7 @@ Mute a user.
 
 Unmute a user.
 
-`bot.moderateUnmuteUser('5609c755970e920300a44e88', callback);`
+`bot.moderateUnmuteUser(id, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to unmute
@@ -197,7 +197,7 @@ Unmute a user.
 
 Remove DJ from the queue.
 
-`bot.moderateRemoveDJ('5609c755970e920300a44e88', callback);`
+`bot.moderateRemoveDJ(id, callback);`
 
 ###### Arguments
 **id** `string` The id of the user to remove
@@ -256,7 +256,7 @@ _Useful for checking against `id` in `roomPlaylistUpdate` to verify the same med
 
 ###### Returns
 
-`'5626ec596d3e992800d9c461'` or `undefined`
+`string` or `undefined`
 
 ---
 
@@ -288,7 +288,7 @@ Get the time elapsed of the current media in milliseconds.
 
 Get a user by their ID.
 
-`bot.getUser('5609c755970e920300a44e88');`
+`bot.getUser(id);`
 
 ###### Arguments
 **id** `string` The id of the user to get
@@ -396,7 +396,7 @@ Check if the user is the room creator.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -411,7 +411,7 @@ Check if the user is a room owner.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -426,7 +426,7 @@ Check if the user is a room manager.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -441,7 +441,7 @@ Check if the user is a room mod.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -456,7 +456,7 @@ Check if the user is a room VIP.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -471,7 +471,7 @@ Check if the user is a room resident DJ.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
 
 ---
 
@@ -486,4 +486,4 @@ Check if the user is member of the room staff.
 
 ###### Returns
 
-`true` or `false`
+`boolean`
