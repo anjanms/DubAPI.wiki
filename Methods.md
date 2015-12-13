@@ -13,6 +13,8 @@
 - [moderateMuteUser](#moderatemuteuser)
 - [moderateUnmuteUser](#moderateunmuteuser)
 - [moderateRemoveDJ](#moderateremovedj)
+- [moderateSetRole](#moderatesetrole)
+- [moderateUnsetRole](#moderateunsetrole)
 - [updub](#updub)
 - [downdub](#downdub)
 - [getMedia](#getmedia)
@@ -201,6 +203,36 @@ Remove DJ from the queue.
 
 ###### Arguments
 **id** `string` The id of the user to remove
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### moderateSetRole
+
+Set user role.
+
+`bot.moderateSetRole(id, role, callback);`
+
+###### Arguments
+**id** `string` The id of the user
+
+**role** `string` The id or type of the role
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### moderateUnsetRole
+
+Unset user role.
+
+`bot.moderateUnsetRole(id, role, callback);`
+
+###### Arguments
+**id** `string` The id of the user
+
+**role** `string` The id or type of the role
 
 **callback** `requestCallback` An optional callback to execute after the request completes
 
