@@ -3,8 +3,10 @@
 - [chatMessage](#chatmessage)
 - [chatSkip](#chatskip)
 - [deleteChatMessage](#deletechatmessage)
-- [roomPlaylistUpdate](#roomplaylistupdate)
 - [roomPlaylistDub](#roomplaylistdub)
+- [roomPlaylistQueueUpdate](#roomplaylistqueueupdate)
+- [roomPlaylistUpdate](#roomplaylistupdate)
+- [roomUpdate](#roomupdate)
 - [userBan](#userban)
 - [userJoin](#userjoin)
 - [userKick](#userkick)
@@ -55,6 +57,43 @@
 
 ---
 
+#### roomPlaylistDub
+
+```javascript
+{
+    type: 'room_playlist-dub',
+    user: {userObject},
+    dubtype: 'updub'
+}
+```
+
+---
+
+#### roomPlaylistQueueUpdate
+
+```javascript
+{
+    type: 'room_playlist-queue-update-dub',
+    queue: [
+        {
+            id: '56704de5eb9a1968003b7a23',
+            uid: '56003aba621a9e03003165b8',
+            media: {mediaObject},
+            user: {userObject}
+        },
+        {
+            id: '56691ded8bed46b9007752ca',
+            uid: '560980dcd3ec4d030049c986',
+            media: {mediaObject},
+            user: {userObject}
+        },
+        {...}
+    ]
+}
+```
+
+---
+
 #### roomPlaylistUpdate
 
 ```javascript
@@ -78,18 +117,16 @@
 
 ---
 
-#### roomPlaylistDub
+#### roomUpdate
 
 ```javascript
 {
-    type: 'room_playlist-dub',
-    user: {userObject},
-    dubtype: 'updub'
+    room: {roomObject},
+    type: 'room-update'
 }
 ```
 
 ---
-
 #### userBan
 
 ```javascript
