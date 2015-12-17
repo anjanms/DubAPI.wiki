@@ -1,8 +1,74 @@
 ## Objects
 
-- [userObject](#userobject)
 - [mediaObject](#mediaobject)
+- [roomObject](#roomobject)
+- [userObject](#userobject)
 - [requestCallback](#requestcallback)
+
+---
+
+#### mediaObject
+
+```javascript
+{
+    id: '5607f956b0774d0300e4d448',
+    name: '[FRAME] Tartarus ft. Ibeabronyrapper - F3nning - Feather',
+    description: null,
+    images: [Object],
+    type: 'youtube',
+    fkid: 'TzBWxIpz7rM',
+    streamUrl: null,
+    fileUrl: null,
+    songLength: 295000,
+    songBitrate: null,
+    songMeta: null,
+    created: 1443363158051
+}
+```
+
+---
+
+#### roomObject
+
+```javascript
+{
+    id: '55ff9491196f170300cc0bf5',
+    user: '55ff94021564a403003f4f8c',
+    name: 'anjanms',
+    description: ':eggplant: :eggplant: :eggplant: :eggplant:',
+    roomUrl: 'anjanms',
+    realTimeChannel: 'dubtrackfm-anjanms',
+    status: 1,
+    roomType: 'room',
+    isPublic: false,
+    lang: null,
+    musicType: null,
+    password: null,
+    allowedDjs: 0,
+    maxLengthSong: 0,
+    displayQueue: false,
+    background: {
+        public_id: 'rljlljkz6qq3evgylok1',
+        version: 1447086136,
+        width: 1945,
+        height: 900,
+        format: 'png',
+        resource_type: 'image',
+        tags: [],
+        bytes: 580686,
+        type: 'upload',
+        etag: '62e059562ab0ce4c386e3deae33f2635',
+        url: 'http://res.cloudinary.com/hhberclba/image/upload/v1447086136/rljlljkz6qq3evgylok1.png',
+        secure_url: 'https://res.cloudinary.com/hhberclba/image/upload/v1447086136/rljlljkz6qq3evgylok1.png'
+    },
+    created: 1442813073547,
+    updated: 1442813073547,
+    roomEmbed: 'https://www.youtube.com/embed/CKBV7vLirv8?rel=0&amp;autoplay=1',
+    activeUsers: 1,
+    lockQueue: false,
+    welcomeMessage: ':horse:'
+}
+```
 
 ---
 
@@ -28,27 +94,6 @@
     muted: false,
     order: 99999,
     dub: undefined
-}
-```
-
----
-
-#### mediaObject
-
-```javascript
-{
-    id: '5607f956b0774d0300e4d448',
-    name: '[FRAME] Tartarus ft. Ibeabronyrapper - F3nning - Feather',
-    description: null,
-    images: [Object],
-    type: 'youtube',
-    fkid: 'TzBWxIpz7rM',
-    streamUrl: null,
-    fileUrl: null,
-    songLength: 295000,
-    songBitrate: null,
-    songMeta: null,
-    created: 1443363158051
 }
 ```
 
