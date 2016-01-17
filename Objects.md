@@ -26,6 +26,8 @@
 }
 ```
 
+**Note:** A mediaObject may be undefined if the data received from Dubtrack was malformed or incomplete.
+
 ---
 
 #### roomObject
@@ -96,6 +98,8 @@
     dub: undefined
 }
 ```
+
+**Note:** A userObject may be undefined as a result of a state synchronization issue.
 
 ---
 
