@@ -106,6 +106,7 @@
         user: {userObject},
         score: {
             updubs: 5,
+            grabs: 0,
             downdubs: 0
         }
     },
