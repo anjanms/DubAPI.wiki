@@ -36,6 +36,7 @@
 - [isVIP](#isvip)
 - [isResidentDJ](#isresidentdj)
 - [isStaff](#isstaff)
+- [hasPermission](#haspermission)
 
 ---
 
@@ -93,7 +94,7 @@ Get the last 512 chat message events.
 
 Send a message in the chat. 
 
-_Note: Message will be split into multiple messages if over 140 chars._
+_Note: Message will be split into multiple messages if over 255 chars._
 
 `bot.sendChat(message);`
 
@@ -242,7 +243,11 @@ Unset user role.
 
 Updub the currently playing song.
 
-`bot.updub();`
+`bot.updub(callback);`
+
+###### Arguments
+
+**callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
 
@@ -250,7 +255,11 @@ Updub the currently playing song.
 
 Downdub the currently playing song.
 
-`bot.downdub();`
+`bot.downdub(callback);`
+
+###### Arguments
+
+**callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
 
@@ -274,7 +283,7 @@ Get the current room score.
 
 ###### Returns
 
-`{updubs: 5, downdubs: 0}` or `undefined`
+`{updubs: 5, grabs: 1, downdubs: 0}` or `undefined`
 
 ---
 
@@ -336,7 +345,7 @@ Get a user by their ID.
 
 Get a user by their username.
 
-`bot.getUser('fimbot');`
+`bot.getUser(username);`
 
 ###### Arguments
 **username** `string` The username of the user to get
@@ -515,6 +524,23 @@ Check if the user is member of the room staff.
 
 ###### Arguments
 **object** `userObject` The user to check
+
+###### Returns
+
+`boolean`
+
+---
+
+#### hasPermission
+
+Check if the user has a given permission.
+
+`bot.hasPermission({userObject}, permission);`
+
+###### Arguments
+**object** `userObject` The user to check
+
+**permission** `string` The the permission to check for
 
 ###### Returns
 
