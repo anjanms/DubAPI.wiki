@@ -15,6 +15,7 @@
 - [moderateRemoveDJ](#moderateremovedj)
 - [moderateSetRole](#moderatesetrole)
 - [moderateUnsetRole](#moderateunsetrole)
+- [moderateLockQueue](#moderatelockqueue)
 - [updub](#updub)
 - [downdub](#downdub)
 - [getMedia](#getmedia)
@@ -239,6 +240,19 @@ Unset user role.
 
 ---
 
+#### moderateLockQueue
+
+Lock or unlock the queue.
+
+`bot.moderateLockQueue(locked, callback);`
+
+###### Arguments
+**locked** `boolean` Queue lock state
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
 #### updub
 
 Updub the currently playing song.
@@ -345,10 +359,12 @@ Get a user by their ID.
 
 Get a user by their username.
 
-`bot.getUser(username);`
+`bot.getUser(username, ignoreCase);`
 
 ###### Arguments
 **username** `string` The username of the user to get
+ 
+**ignoreCase** `boolean` Ignore case when comparing usernames
 
 ###### Returns
 
