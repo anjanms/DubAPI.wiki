@@ -4,10 +4,12 @@
 - [chatSkip](#chatskip)
 - [deleteChatMessage](#deletechatmessage)
 - [roomPlaylistDub](#roomplaylistdub)
+- [roomPlaylistGrab](#roomplaylistgrab)
 - [roomPlaylistQueueUpdate](#roomplaylistqueueupdate)
 - [roomPlaylistUpdate](#roomplaylistupdate)
 - [roomUpdate](#roomupdate)
 - [userBan](#userban)
+- [userImageUpdate](#userimageupdate)
 - [userJoin](#userjoin)
 - [userKick](#userkick)
 - [userLeave](#userleave)
@@ -69,6 +71,16 @@
 
 ---
 
+#### roomPlaylistGrab
+
+```javascript
+{
+    type: 'room_playlist-queue-update-grabs',
+    user: {userObject}
+}
+```
+
+---
 #### roomPlaylistQueueUpdate
 
 ```javascript
@@ -128,6 +140,7 @@
 ```
 
 ---
+
 #### userBan
 
 ```javascript
@@ -136,6 +149,17 @@
     user: {userObject},
     type: 'user-ban',
     mod: {userObject}
+}
+```
+
+---
+
+#### userImageUpdate
+
+```javascript
+{
+    type: 'user_update',
+    user: {userObject}
 }
 ```
 
@@ -238,9 +262,9 @@
 
 #### userUpdate
 
-```javascript
+```javascript 
 {
-    type: 'user-update',
+    type: 'user_update',
     user: {userObject}
 }
 ```
