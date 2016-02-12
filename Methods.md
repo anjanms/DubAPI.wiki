@@ -3,8 +3,15 @@
 - [connect](#connect)
 - [disconnect](#disconnect)
 - [reconnect](#reconnect)
-- [getChatHistory](#getchathistory)
 - [sendChat](#sendchat)
+- [getChatHistory](#getchathistory)
+- [getRoomMeta](#getroommeta)
+- [getQueue](#getqueue)
+- [getQueuePosition](#getqueueposition)
+- [queueMedia](#queuemedia)
+- [queuePlaylist](#queueplaylist)
+- [clearQueue](#clearqueue)
+- [pauseQueue](#pausequeue)
 - [moderateSkip](#moderateskip)
 - [moderateDeleteChat](#moderatedeletechat)
 - [moderateBanUser](#moderatebanuser)
@@ -13,6 +20,8 @@
 - [moderateMuteUser](#moderatemuteuser)
 - [moderateUnmuteUser](#moderateunmuteuser)
 - [moderateRemoveDJ](#moderateremovedj)
+- [moderateRemoveSong](#moderateremovesong)
+- [moderatePauseDJ](#moderatepausedj)
 - [moderateSetRole](#moderatesetrole)
 - [moderateUnsetRole](#moderateunsetrole)
 - [moderateLockQueue](#moderatelockqueue)
@@ -68,6 +77,19 @@ Reconnect to the currently connected room.
 
 ---
 
+#### sendChat
+
+Send a message in the chat. 
+
+_Note: Message will be split into multiple messages if over 255 chars._
+
+`bot.sendChat(message);`
+
+###### Arguments
+**message** `string` The message to send
+
+---
+
 #### getChatHistory
 
 Get the last 512 chat message events.
@@ -91,16 +113,103 @@ Get the last 512 chat message events.
 
 ---
 
-#### sendChat
+#### getRoomMeta
 
-Send a message in the chat. 
+Get the room metadata.
 
-_Note: Message will be split into multiple messages if over 255 chars._
+`bot.getRoomMeta();`
 
-`bot.sendChat(message);`
+###### Returns
+
+`{roomObject}`
+
+---
+
+#### getQueue
+
+Get the room queue.
+
+`bot.getQueue();`
+
+###### Returns
+
+```javascript
+[
+    {
+        id: '5609c279425d2903003faec4',
+        uid: '56003aba621a9e03003165b8',
+        media: {mediaObject},
+        user: {userObject}
+    }
+]
+```
+
+---
+
+#### getQueuePosition
+
+Get the position of a user in the queue.
+
+`bot.getQueuePosition(id);`
 
 ###### Arguments
-**message** `string` The message to send
+**id** `string` The id of the user to get the position of
+
+###### Returns
+
+`number`
+
+---
+
+#### queueMedia
+
+Add media to the bot's queue.
+
+`bot.queueMedia(type, fkid, callback);`
+
+###### Arguments
+**type** `string` The media type (currently 'soundcloud' or 'youtube')
+
+**fkid** `string` The media id
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### queuePlaylist
+
+Add a playlist to the bot's queue.
+
+`bot.queuePlaylist(playlistid, callback);`
+
+###### Arguments
+**playlistid** `string` The id of the playlist to queue
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### clearQueue
+
+Clear the bot's queue.
+
+`bot.clearQueue(callback);`
+
+###### Arguments
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### pauseQueue
+
+Pause or unpause the bot's queue.
+
+`bot.pauseQueue(pause, callback);`
+
+###### Arguments
+**pause** `boolean` The value to set
+
+**callback** `requestCallback` An optional callback to execute after the request completes
 
 ---
 
@@ -205,6 +314,32 @@ Remove DJ from the queue.
 
 ###### Arguments
 **id** `string` The id of the user to remove
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### moderateRemoveSong
+
+Remove a song from the queue.
+
+`bot.moderateRemoveSong(id, callback);`
+
+###### Arguments
+**id** `string` The id of the user that queued the song
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### moderatePauseDJ
+
+Pause a DJ's queue.
+
+`bot.moderatePauseDJ(id, callback);`
+
+###### Arguments
+**id** `string` The id of the user to pause
 
 **callback** `requestCallback` An optional callback to execute after the request completes
 
