@@ -19,6 +19,7 @@
 - [moderateKickUser](#moderatekickuser)
 - [moderateMuteUser](#moderatemuteuser)
 - [moderateUnmuteUser](#moderateunmuteuser)
+- [moderateMoveDJ](#moderateMoveDJ)
 - [moderateRemoveDJ](#moderateremovedj)
 - [moderateRemoveSong](#moderateremovesong)
 - [moderatePauseDJ](#moderatepausedj)
@@ -301,6 +302,21 @@ Unmute a user.
 
 ###### Arguments
 **id** `string` The id of the user to unmute
+
+**callback** `requestCallback` An optional callback to execute after the request completes
+
+---
+
+#### moderateMoveDJ
+
+Move a DJ in the queue
+
+`bot.moderateMoveDJ(id, position, callback);`
+
+###### Arguments
+**id** `string` The id of the user to move
+
+**position** `int` Position in the queue for the user to be moved to
 
 **callback** `requestCallback` An optional callback to execute after the request completes
 
