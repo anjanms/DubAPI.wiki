@@ -84,10 +84,12 @@ Send a message in the chat.
 
 _Note: Message will be split into multiple messages if over 255 chars._
 
-`bot.sendChat(message);`
+`bot.sendChat(message, callback);`
 
 ###### Arguments
 **message** `string` The message to send
+
+**callback** `requestCallback` An optional callback to execute after the request (requests if the message is splitted) completes
 
 ---
 
