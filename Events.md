@@ -264,7 +264,7 @@
 
 ```javascript 
 {
-    type: 'user_update',
+    type: 'user0update',
     user: {userObject}
 }
 ```
