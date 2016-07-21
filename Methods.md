@@ -19,7 +19,7 @@
 - [moderateKickUser](#moderatekickuser)
 - [moderateMuteUser](#moderatemuteuser)
 - [moderateUnmuteUser](#moderateunmuteuser)
-- [moderateMoveDJ](#moderatemoveDJ)
+- [moderateMoveDJ](#moderatemovedj)
 - [moderateRemoveDJ](#moderateremovedj)
 - [moderateRemoveSong](#moderateremovesong)
 - [moderatePauseDJ](#moderatepausedj)
