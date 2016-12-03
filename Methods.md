@@ -512,7 +512,7 @@ Get a user by their ID.
 
 Get a user by their username.
 
-`bot.getUser(username, ignoreCase);`
+`bot.getUserByName(username, ignoreCase);`
 
 ###### Arguments
 **username** `string` The username of the user to get
